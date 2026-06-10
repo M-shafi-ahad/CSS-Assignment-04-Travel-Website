@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box
+}
+header{
+    padding:6px 80px;
+    background-color: rgb(3, 37, 26);
+    text-transform: capitalize;
+    text-align: center;
+    
+}
+body{
+background-color: snow; 
+}
+
+.logo{   
+display: inline-block;
+color: white;
+font-size: 2rem;
+text-transform: capitalize;
+float: left;
+}
+.navbar{
+    display: inline-block;
+    width: 70%;
+     text-align: center;     
+     padding: 8px;
+
+}
+.navbar li{
+        display: inline-block;
+        font-size: 1rem;
+        font-size: 1.3rem;
+        margin: 0px 10px;   
+}
+.navbar a{
+        text-decoration:none; 
+        color: white;    
+}
+.navbar a:hover{
+    color: yellowgreen;
+    border-bottom: 1px solid yellowgreen;
+}
+
+.clear{
+    clear: both;
+}
+
+.btn{
+    display: inline-block;
+    float: right;
+    padding: 8px;
+
+}
+.btn button{
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+.log{
+    background-color: gainsboro;
+    border: 1px solid rgb(151, 132, 132);
+}
+.log:hover{
+    background-color: grey;
+    border: 1px solid gray;
+}
+
+
+.reg{
+    background-color:black;
+    color: white;
+    border: 1px solid black;
+}
+
+.reg:hover{
+    background-color: blue;
+    border: 1px solid rgb(60, 60, 241);
+}
+
+/* }---------------------- */
+.img{
+background-image: linear-gradient(rgba(0,0,0, 0.7), rgba(0,0,0, 0.9)), url(https://newtraveler.netlify.app/images/hero.jpg);
+background-size: cover;
+height: 91vh;
+background-position: center;
+}
+.hero{
+    position: relative;
+    text-align: center;
+    width:800px;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+
+
+
+}
+.hero1{
+   font-size: 3rem;
+   text-align: center;
+   width:500px;   
+   margin: 0px auto;
+}
+.hero2{
+    text-align: center;
+    font-size: 1.2rem;
+    width:700px;
+    margin: 0px auto;
+        
+
+}
+.herobtn{
+     text-transform: capitalize;
+     text-align: center;
+     font-size: 1.2rem;
+     width:120px;
+     margin: 0px auto;
+     border: 3px solid rgb(230, 223, 223);
+     padding: 7px 15px;
+     border-radius: 30px;   
+     margin-top: 10px;   
+        
+     
+}
+.snaptrips{
+    margin-top: 80px;
+    height: 310px;
+    width: 530px;
+    margin-left: 70px;
+}
+.exp{
+    text-transform: capitalize;    
+    font-size: 50px;
+    height: 180px;
+    font-size: 50px;
+    width: 380px;
+}
+.exp span{
+    color: gold;
+}
+.snaptrips p{
+    font-size: 18px;
+    margin-top: 20px;
+    width: 500px;
+}
+.explore span{
+    color: rgb(0, 89, 255);
+}
+
+.lets button {
+    border: 1px solid rgb(20, 1, 1);
+    padding: 10px 25px;
+    color: white;
+    background-color: black;
+    border-radius: 13px;
+    margin-left: 2px;
+    margin-top: 10px;
+}
+
+/* -------------------------------------CARD ------------------------------------- */
+.card{
+    margin-left: 60px;
+    margin-top: 20px;
+
+
+}
+.main-card{
+    width: 18.1rem;
+    border: 2px solid rgb(0, 238, 255);
+    background-color:azure;
+    height: 70vh;
+    border-radius:10px;
+    margin-left: 10px;
+    float: left;
+
+}
+.crdimg img{
+        width: 17.8rem;
+        border-radius:10px;
+        margin-bottom: 12px;
+}
+.star {
+    color: gold;
+    font-size: 20px;
+}
+.star span {
+    color: black;
+}
+.star span span {
+    color: black;
+    
+}
+.cardsec{
+    margin-left: 20px;
+    line-height: 25px;
+}
+
+/* ------------------------------------footer-------------------------------------- */
+footer{
+    /* border: 1px solid green; */
+    clear: both;
+    /* margin-top: 600px; */
+    margin: 600px auto 20px;
+    font-size: 20px;
+    padding: 10px;
+}
+footer div{
+    text-align: center;
+    width: 100%;                                                                                                                                    
+}
+.ins {
+    display: inline-block;
+    text-align: center;
+    color:#1877F2;
+    padding: 10px;
+}
+.ins span{
+    color: red;
+}
+.ins i{
+    padding: 0px 10px;
+}
